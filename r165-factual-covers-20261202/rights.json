@@ -1,0 +1,62 @@
+[
+  {
+    "source": "https://commons.wikimedia.org/wiki/File:Natural_Gas_Pipeline_Station.jpg",
+    "license": "CC BY 4.0",
+    "artist": "Mbrickn",
+    "source_asset_sha256": "20b63629ad00cad3aa7f826859c3bf4224ad9fa7970228f7f6451a916415f440",
+    "modification": "Previously licensed crop, resized and re-encoded; no headline overlay",
+    "variants": [
+      {
+        "relative": "r165-factual-covers-20261202/nymex-natural-gas-drops-145-impact-on-480.webp",
+        "width": 480,
+        "height": 252,
+        "sha256": "2a519e3ac82efdbd4db4c2f8739334ccb7bc1b2521413e75aca31edecd906a0a",
+        "bytes": 48398
+      },
+      {
+        "relative": "r165-factual-covers-20261202/nymex-natural-gas-drops-145-impact-on-800.webp",
+        "width": 800,
+        "height": 420,
+        "sha256": "9e7753b9d9f52a54488d1c2e7da400065403578a740b4c56dd57cbe6e0fa0631",
+        "bytes": 116516
+      },
+      {
+        "relative": "r165-factual-covers-20261202/nymex-natural-gas-drops-145-impact-on-1200.webp",
+        "width": 1200,
+        "height": 630,
+        "sha256": "b4eaf800fd4c193aaab35f0b5890d2cce65b211128d5f7625ef517a669f0684c",
+        "bytes": 196316
+      }
+    ]
+  },
+  {
+    "source": "https://commons.wikimedia.org/wiki/File:Wafer_-_1.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Windell Oskay",
+    "source_asset_sha256": "dfa4624863d88d2d4560a78917c2266cf1ff905c190f9482eee10fb1eaec8b4c",
+    "modification": "Previously licensed crop, resized and re-encoded; no headline overlay",
+    "variants": [
+      {
+        "relative": "r165-factual-covers-20261202/tsmc-revenue-at-nt5119b-and-september-480.webp",
+        "width": 480,
+        "height": 252,
+        "sha256": "8517c8bcb310668c79301a41bf0234082cdd9b65f094c5c5052e2b019a9dea21",
+        "bytes": 13330
+      },
+      {
+        "relative": "r165-factual-covers-20261202/tsmc-revenue-at-nt5119b-and-september-800.webp",
+        "width": 800,
+        "height": 420,
+        "sha256": "d9268b159e5ea55b7c784a65f25bf2dde80959f57807eb8b957ee58a56eb245c",
+        "bytes": 28924
+      },
+      {
+        "relative": "r165-factual-covers-20261202/tsmc-revenue-at-nt5119b-and-september-1200.webp",
+        "width": 1200,
+        "height": 630,
+        "sha256": "2de61f56bdbe29bfbd9b4e04b889271c069ed8a94f4b2d6c3754c709bda8a007",
+        "bytes": 57664
+      }
+    ]
+  }
+]
