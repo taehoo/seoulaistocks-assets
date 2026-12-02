@@ -1,0 +1,30 @@
+{
+  "source": "https://commons.wikimedia.org/wiki/File:Gas_pipeline_odourant_injection_facility.JPG",
+  "license": "CC BY 3.0",
+  "artist": "Glen Dillon",
+  "source_asset_sha256": "b1e7e3143fbbff60670a66559c93f3b16b17025d5c205a2bd6931e1253c54fa3",
+  "modification": "Restore licensed contextual crop without unsupported headline overlay; responsive re-encoding",
+  "variants": [
+    {
+      "relative": "r166-factual-photos-20261202/gas-pipeline-section-480.webp",
+      "width": 480,
+      "height": 252,
+      "sha256": "3606614a67353fa4067011963dc2bad6673189b156649244662723bd0a3cae26",
+      "bytes": 42494
+    },
+    {
+      "relative": "r166-factual-photos-20261202/gas-pipeline-section-800.webp",
+      "width": 800,
+      "height": 420,
+      "sha256": "73ecf07b54cb3f20f4bdf14ec8643068437115a9ee48b39ce965f36a70cf1205",
+      "bytes": 107280
+    },
+    {
+      "relative": "r166-factual-photos-20261202/gas-pipeline-section-1200.webp",
+      "width": 1200,
+      "height": 630,
+      "sha256": "a834a43bf2eac77ee73f7e8622e09cd0ca93336d58e71ed5189a7b04a29b40a3",
+      "bytes": 194212
+    }
+  ]
+}
