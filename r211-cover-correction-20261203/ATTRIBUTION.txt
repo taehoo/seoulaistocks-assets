@@ -1,0 +1,7 @@
+Photo: UCL Mathematical and Physical Sciences, London, UK
+Source: https://commons.wikimedia.org/wiki/File:Cleanroom_(9150588056).jpg
+License: CC BY 2.0 — https://creativecommons.org/licenses/by/2.0
+Original SHA-1: ab29e2a153106dbff3c6d66cda72b01a3417daff
+Original dimensions: 3872 x 2592
+Changes: aspect-preserving resize and WebP encoding, no crop or overlay.
+Archival contextual photograph, not evidence of the 2026 event.
