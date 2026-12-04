@@ -1,0 +1,31 @@
+{
+  "source": "https://commons.wikimedia.org/wiki/File:Seoul_view.jpg",
+  "artist": "Andrew and Annemarie",
+  "photo_license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "original_photo_sha1": "e4d3db26e5125ab17b7c07ba35c2749d6f765c12",
+  "credit": "Office towers in Yeouido, Seoul. Archival contextual photograph, not evidence of this article’s trading event, company factory, or HBM qualification. Original capture date: 2014-08-08. Photo: Andrew and Annemarie · Wikimedia Commons original · CC BY-SA 2.0 . Resized/converted copy; applicable original image licence retained. The adapted image, including any resized or cropped copy, is distributed under CC BY-SA 2.0 ShareAlike terms.",
+  "changes": "Existing licensed archival photograph proportionally resized, without additional crop, placed beside a separate editorial headline in a 16:9 layout. Not an event photograph or endorsement.",
+  "adapted_cover_license": "CC BY-SA 2.0",
+  "restrictions": "",
+  "variants": [
+    {
+      "file": "cover-480.webp",
+      "sha256": "e4e0b6fc7ebc40967ce97a22478c786712cd7b9637b3d110b1b828f8545c09f8",
+      "width": 480,
+      "height": 270
+    },
+    {
+      "file": "cover-800.webp",
+      "sha256": "a29374b2a6ac6b240b8aa8c6ace3abfcf70b0abb9dacf6b529e6fea16f24518d",
+      "width": 800,
+      "height": 450
+    },
+    {
+      "file": "cover-1600.webp",
+      "sha256": "7ab9a7a98652e3b17ece3b7374f8ee7ecd4e6b8ac65ffa391ef5fe7af50c0d0a",
+      "width": 1600,
+      "height": 900
+    }
+  ]
+}

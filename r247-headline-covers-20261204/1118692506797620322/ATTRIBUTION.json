@@ -1,0 +1,31 @@
+{
+  "source": "https://commons.wikimedia.org/wiki/File:Silicon_Wafer_20190210.jpg",
+  "artist": "Enrique Jiménez",
+  "photo_license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "original_photo_sha1": "90362f17a83170501997bbb7f5c04fd5c30eae81",
+  "credit": "Silicon wafer archival photograph by Enrique Jiménez. Original photo · CC BY-SA 2.0 . Resized and converted to WebP; the adapted image remains available under CC BY-SA 2.0. No stock-return headline is embedded in this image.",
+  "changes": "Existing licensed archival photograph proportionally resized, without additional crop, placed beside a separate editorial headline in a 16:9 layout. Not an event photograph or endorsement.",
+  "adapted_cover_license": "CC BY-SA 2.0",
+  "restrictions": "",
+  "variants": [
+    {
+      "file": "cover-480.webp",
+      "sha256": "ffe5c39b4e48c8d38e4f26875d805527a8b432d04ebd42a2e13050cd8f60b139",
+      "width": 480,
+      "height": 270
+    },
+    {
+      "file": "cover-800.webp",
+      "sha256": "793a7d371ca8ed1143c0ff65557d44830b3ce9138d0f2ba02e7892283dd0b24d",
+      "width": 800,
+      "height": 450
+    },
+    {
+      "file": "cover-1600.webp",
+      "sha256": "5a61b0b72ef362faeab322e52d541667ff65ad081bf2d31be687c377b32d607f",
+      "width": 1600,
+      "height": 900
+    }
+  ]
+}

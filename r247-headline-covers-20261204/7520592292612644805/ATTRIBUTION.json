@@ -1,0 +1,31 @@
+{
+  "source": "https://commons.wikimedia.org/wiki/File:Natural_Gas_Pipeline_Station.jpg",
+  "artist": "Mbrickn",
+  "photo_license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "original_photo_sha1": "078cf76c7d9c1c72f06bcee7b8528a1e5a98a02f",
+  "credit": "Photograph of an actual natural-gas pipeline facility, not the Korean infrastructure discussed in this article. Photo: Mbrickn / Wikimedia Commons; original file ; CC BY 4.0 . Image cropped/resized to WebP; presented for editorial context.",
+  "changes": "Existing licensed archival photograph proportionally resized, without additional crop, placed beside a separate editorial headline in a 16:9 layout. Not an event photograph or endorsement.",
+  "adapted_cover_license": "Photo remains under original license; no additional restriction on original photo.",
+  "restrictions": "",
+  "variants": [
+    {
+      "file": "cover-480.webp",
+      "sha256": "ce81ffdf29c7a8cfc1fafcbe9802d4e970e72f9d2181a1dacb85e037c871987c",
+      "width": 480,
+      "height": 270
+    },
+    {
+      "file": "cover-800.webp",
+      "sha256": "49423c2f608cae7d59409684c527b2d982effd870a9fa57eb9a457cd55faba0d",
+      "width": 800,
+      "height": 450
+    },
+    {
+      "file": "cover-1600.webp",
+      "sha256": "1d085e1da74201d45b4a3cb6c523120d36e4c37ba461d967df55748d2b032811",
+      "width": 1600,
+      "height": 900
+    }
+  ]
+}

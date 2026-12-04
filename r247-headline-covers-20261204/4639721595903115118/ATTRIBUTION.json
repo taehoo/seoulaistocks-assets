@@ -1,0 +1,31 @@
+{
+  "source": "https://commons.wikimedia.org/wiki/File:Wafer_-_1.jpg",
+  "artist": "Windell Oskay",
+  "photo_license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "original_photo_sha1": "a030a33615519a5a37e600dc83df1c3d2d3af28b",
+  "credit": "Photograph of a real semiconductor wafer or wafer-processing equipment, not an image of the article's claimed 2026 event. Photo: Windell Oskay / Wikimedia Commons; original file ; CC BY 2.0 . Image cropped/resized to WebP; presented for editorial context.",
+  "changes": "Existing licensed archival photograph proportionally resized, without additional crop, placed beside a separate editorial headline in a 16:9 layout. Not an event photograph or endorsement.",
+  "adapted_cover_license": "Photo remains under original license; no additional restriction on original photo.",
+  "restrictions": "",
+  "variants": [
+    {
+      "file": "cover-480.webp",
+      "sha256": "6774d749c6143c7e4a28682461a76b737ea276720b0b808a08eb80d5f8f3d253",
+      "width": 480,
+      "height": 270
+    },
+    {
+      "file": "cover-800.webp",
+      "sha256": "4e6637085638629aec9dcf4c4f6f3c7baa76833fc247cb303d600d3dfcb607c8",
+      "width": 800,
+      "height": 450
+    },
+    {
+      "file": "cover-1600.webp",
+      "sha256": "a21c4204ed019400c1ea8ebb06514925d38d42a29d9f5d28a47bb3dc258159ce",
+      "width": 1600,
+      "height": 900
+    }
+  ]
+}

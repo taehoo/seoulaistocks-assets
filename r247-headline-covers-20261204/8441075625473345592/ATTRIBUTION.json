@@ -1,0 +1,31 @@
+{
+  "source": "https://commons.wikimedia.org/wiki/File:63_Building,_Seoul_(15494852338).jpg",
+  "artist": "Aleksandr Zykov from Russia",
+  "photo_license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "original_photo_sha1": "d2aa5c24bfa77a5c29411278f4e5c13d036ec751",
+  "credit": "Yeouido and the Han River, Seoul. Archival contextual photograph, not evidence of this article’s trading event, company factory, or HBM qualification. Original capture date: 2014-09-05. Photo: Aleksandr Zykov from Russia · Wikimedia Commons original · CC BY-SA 2.0 . Resized/converted copy; applicable original image licence retained. The adapted image, including any resized or cropped copy, is distributed under CC BY-SA 2.0 ShareAlike terms.",
+  "changes": "Existing licensed archival photograph proportionally resized, without additional crop, placed beside a separate editorial headline in a 16:9 layout. Not an event photograph or endorsement.",
+  "adapted_cover_license": "CC BY-SA 2.0",
+  "restrictions": "",
+  "variants": [
+    {
+      "file": "cover-480.webp",
+      "sha256": "ea26752fd0caf2df537e578e3560635b7ae55515588375cfbe425404268f2fd6",
+      "width": 480,
+      "height": 270
+    },
+    {
+      "file": "cover-800.webp",
+      "sha256": "0b15a072a1d45df5a05c06aa252958d23fba5c4948d7e40b863f9cf8f9636d2a",
+      "width": 800,
+      "height": 450
+    },
+    {
+      "file": "cover-1600.webp",
+      "sha256": "53f4f01cdd57bca0aef5afd3c037a0186a53372d9fd2a3ee3f929630dd48f4b0",
+      "width": 1600,
+      "height": 900
+    }
+  ]
+}
