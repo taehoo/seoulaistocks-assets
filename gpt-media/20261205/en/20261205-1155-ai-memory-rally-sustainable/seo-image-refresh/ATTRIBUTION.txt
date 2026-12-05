@@ -1,0 +1,4 @@
+Cover: cropped/resized photographic composite with editorial company name labels. Photos by ITEagle Europe - Sebastiaan Broekhoven, CC BY-SA 4.0.
+Samsung: https://commons.wikimedia.org/wiki/File:Samsung_32GB_DDR4-2133_ECC_LRDIMM_M386A4G40DM0-CPB_-_front_view.jpg
+SK hynix: https://commons.wikimedia.org/wiki/File:SK_hynix_16GB_DDR5-5600_UDIMM_HMCG78AGBUA084N_BA.jpg
+Samsung body: cropped and resized Samsung photo above. These derivatives are CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/ . No endorsement implied. These are conventional DDR4/DDR5 products, not HBM.
